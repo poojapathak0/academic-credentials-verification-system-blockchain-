@@ -1,0 +1,26 @@
+{
+  "name": "academic-credentials-blockchain",
+  "version": "1.0.0",
+  "description": "Blockcerts-inspired academic credential system with NFT diplomas on Polygon",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:web\" \"npm run dev:contracts\"",
+    "dev:web": "cd apps/web && npm run dev",
+    "dev:contracts": "cd contracts && npx hardhat node",
+    "build": "npm run build:web",
+    "build:web": "cd apps/web && npm run build",
+    "deploy:local": "cd contracts && npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:mumbai": "cd contracts && npx hardhat run scripts/deploy.js --network mumbai",
+    "test": "cd contracts && npx hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@types/qrcode": "^1.5.6",
+    "concurrently": "^8.2.2",
+    "ethers": "^6.16.0",
+    "hardhat": "^2.28.6"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0"
+  }
+}

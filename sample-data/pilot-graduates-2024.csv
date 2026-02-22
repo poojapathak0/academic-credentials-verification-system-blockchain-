@@ -1,0 +1,16 @@
+studentName,studentEmail,walletAddress,degree,major,graduationDate,gpa
+Ram Kumar Sharma,ram.sharma@tu.edu.np,0x1234567890123456789012345678901234567890,Bachelor of Science,Computer Science,2024-05-15,3.85
+Sita Devi Poudel,sita.poudel@ku.edu.np,0x2345678901234567890123456789012345678901,Master of Arts,Business Administration,2024-05-15,3.92
+Hari Prasad Acharya,hari.acharya@tu.edu.np,0x3456789012345678901234567890123456789012,Bachelor of Engineering,Civil Engineering,2024-05-20,3.75
+Maya Gurung,maya.gurung@pu.edu.np,0x4567890123456789012345678901234567890123,Bachelor of Arts,Sociology,2024-05-22,3.68
+Suresh Thapa,suresh.thapa@tu.edu.np,0x5678901234567890123456789012345678901234,Master of Science,Physics,2024-06-01,3.91
+Anita Rai,anita.rai@ku.edu.np,0x6789012345678901234567890123456789012345,Bachelor of Commerce,Accounting,2024-06-05,3.78
+Bikram Karki,bikram.karki@tu.edu.np,0x7890123456789012345678901234567890123456,Bachelor of Education,Mathematics,2024-06-10,3.82
+Sunita Bhattarai,sunita.b@pu.edu.np,0x8901234567890123456789012345678901234567,Master of Public Health,Public Health,2024-06-15,3.89
+Nabin Shrestha,nabin.shrestha@ku.edu.np,0x9012345678901234567890123456789012345678,Bachelor of Science,Information Technology,2024-06-18,3.94
+Gita Tamang,gita.tamang@tu.edu.np,0xA012345678901234567890123456789012345678,Bachelor of Nursing,Nursing,2024-06-20,3.71
+Rajesh Adhikari,rajesh.adhikari@pu.edu.np,0xB012345678901234567890123456789012345678,Master of Business Administration,Finance,2024-06-25,3.87
+Kamala Neupane,kamala.neupane@tu.edu.np,0xC012345678901234567890123456789012345678,Bachelor of Law,Law,2024-06-28,3.76
+Dipak Khadka,dipak.khadka@ku.edu.np,0xD012345678901234567890123456789012345678,Bachelor of Architecture,Architecture,2024-07-01,3.83
+Radha Limbu,radha.limbu@tu.edu.np,0xE012345678901234567890123456789012345678,Master of Science,Biotechnology,2024-07-05,3.92
+Prakash Bhandari,prakash.b@pu.edu.np,0xF012345678901234567890123456789012345678,Bachelor of Science,Electronics,2024-07-08,3.79
